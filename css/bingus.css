@@ -1,0 +1,9 @@
+h1{
+    font-family:"franklin gothic medium";
+    font-size: 167px;
+    text-align:center;
+}
+.bandfoto{
+    margin:auto;
+    display:flex;
+}
